@@ -3,7 +3,7 @@
 
 <div align="center">
   <img
-    src="https://i.pinimg.com/1200x/a0/fc/30/a0fc30db8bf949b593be5e4a2b5f07b0.jpg"
+    src="https://i.pinimg.com/1200x/c6/7d/5f/c67d5f6cfbfcb0f8292e21d9559ce115.jpg"
     width="760"
     alt="Anime Banner"
     style="border-radius:12px;"
