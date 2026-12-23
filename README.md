@@ -1,83 +1,29 @@
+<h1 data-importer="text" align="left">Selam mrb mrbbbb adım kıvanç karamese ^^</h1>
 
-<!-- ================= HEADER ================= -->
+###
 
-<div align="center">
-  <img
-    src="https://i.pinimg.com/1200x/c6/7d/5f/c67d5f6cfbfcb0f8292e21d9559ce115.jpg"
-    width="760"
-    alt="Anime Banner"
-    style="border-radius:12px;"
-  />
+<div data-importer="techs" align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/discordjs/discordjs-original.svg" height="40" alt="discordjs logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
 </div>
 
-<br>
+###
 
-<!-- ================= PROFILE ================= -->
-
-<table align="center" width="760">
-<tr>
-<td width="50%" align="center" valign="middle">
-
-<img
-  src="https://count.getloli.com/@:zwenhunter?theme=booru-smtg&padding=5&scale=1&align=top&pixelated=1&darkmode=auto"
-  alt="Profile views"
-/>
-
-</td>
-<td width="50%" align="center" valign="middle">
-
-<h3>CHZENU ᶻ 𝗓 𐰁</h3>
-
-<p>tomboy kızlar<3 ⤸</p>
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<!-- ================= LANGUAGES ================= -->
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/NODE.JS-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/GO-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-<img src="https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white" />
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-
+<div data-importer="socials" align="center">
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="47" height="35" alt="instagram logo"  />
 </div>
 
-<br>
+###
 
-<!-- ================= DATE ================= -->
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/LAST_UPDATED-11.11.2026-efadc9?style=flat-square" />
-
+<div data-importer="image" align="center">
+  <img data-importer="image" height="250" src="https://i.pinimg.com/1200x/c6/7d/5f/c67d5f6cfbfcb0f8292e21d9559ce115.jpg"  />
 </div>
 
-<br>
-
-<!-- ================= ANIME GIF ================= -->
-
-<div align="center">
-
-<img
-  src="https://gifdb.com/images/branded/high/soft-aesthetic-anime-train-station-hd-rdxqewq5b8wxnygu.gif"
-  width="600"
-  alt="Anime Train GIF"
-/>
-
-</div>
-
-<!-- ================= END ================= -->
+###
